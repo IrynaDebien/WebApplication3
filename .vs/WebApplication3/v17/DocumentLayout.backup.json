@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\Razor_IoC\\\u0412_\u0420\u0430\u0431\u043E\u0442\u0435_Razor_IoC\\22_08_25\\WebApplication3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BBA310-16F7-4418-B14D-5C322B9A4521}|WebApplication3.csproj|c:\\users\\debie\\onedrive\\documents\\c#\\razor_ioc\\\u0432_\u0440\u0430\u0431\u043E\u0442\u0435_razor_ioc\\22_08_25\\webapplication3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6BBA310-16F7-4418-B14D-5C322B9A4521}|WebApplication3.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BBA310-16F7-4418-B14D-5C322B9A4521}|WebApplication3.csproj|c:\\users\\debie\\onedrive\\documents\\c#\\razor_ioc\\\u0432_\u0440\u0430\u0431\u043E\u0442\u0435_razor_ioc\\22_08_25\\webapplication3\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6BBA310-16F7-4418-B14D-5C322B9A4521}|WebApplication3.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BBA310-16F7-4418-B14D-5C322B9A4521}|WebApplication3.csproj|c:\\users\\debie\\onedrive\\documents\\c#\\razor_ioc\\\u0432_\u0440\u0430\u0431\u043E\u0442\u0435_razor_ioc\\22_08_25\\webapplication3\\views\\timestamp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6BBA310-16F7-4418-B14D-5C322B9A4521}|WebApplication3.csproj|solutionrelative:views\\timestamp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\Razor_IoC\\\u0412_\u0420\u0430\u0431\u043E\u0442\u0435_Razor_IoC\\22_08_25\\WebApplication3\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\Razor_IoC\\\u0412_\u0420\u0430\u0431\u043E\u0442\u0435_Razor_IoC\\22_08_25\\WebApplication3\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T21:28:38.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\Razor_IoC\\\u0412_\u0420\u0430\u0431\u043E\u0442\u0435_Razor_IoC\\22_08_25\\WebApplication3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\Razor_IoC\\\u0412_\u0420\u0430\u0431\u043E\u0442\u0435_Razor_IoC\\22_08_25\\WebApplication3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T21:25:42.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\Razor_IoC\\\u0412_\u0420\u0430\u0431\u043E\u0442\u0435_Razor_IoC\\22_08_25\\WebApplication3\\Views\\Timestamp\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Timestamp\\Index.cshtml",
+              "ToolTip": "C:\\Users\\debie\\OneDrive\\Documents\\c#\\Razor_IoC\\\u0412_\u0420\u0430\u0431\u043E\u0442\u0435_Razor_IoC\\22_08_25\\WebApplication3\\Views\\Timestamp\\Index.cshtml",
+              "RelativeToolTip": "Views\\Timestamp\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T21:17:04.755Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
